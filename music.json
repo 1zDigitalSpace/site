@@ -1,63 +1,9 @@
 [
   {
-    "song_name": "I Do",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=I%20Do%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/I Do - 周杰伦.mp3"
-  },
-  {
-    "song_name": "Mine Mine",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/songDetail/1018543",
-    "mp3_link": "http://hello.1zdigital.space/music/Mine Mine - 周杰伦.mp3"
-  },
-  {
-    "song_name": "爱的飞行日记",
-    "singer": "周杰伦、杨瑞代",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%88%B1%E7%9A%84%E9%A3%9E%E8%A1%8C%E6%97%A5%E8%AE%B0%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/爱的飞行日记 - 周杰伦、杨瑞代.mp3"
-  },
-  {
-    "song_name": "爱你没差",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%88%B1%E4%BD%A0%E6%B2%A1%E5%B7%AE%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/爱你没差 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "爱琴海",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%88%B1%E7%90%B4%E6%B5%B7%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/爱琴海 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "爱情废柴",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%88%B1%E6%83%85%E5%BA%9F%E6%9F%B4%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/爱情废柴 - 周杰伦.mp3"
-  },
-  {
     "song_name": "爱在西元前",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/songDetail/97740",
     "mp3_link": "http://hello.1zdigital.space/music/爱在西元前 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "安静",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/songDetail/97743",
-    "mp3_link": "http://hello.1zdigital.space/music/安静 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "暗号",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%9A%97%E5%8F%B7%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/暗号 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "白色风车",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%99%BD%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/白色风车 - 周杰伦.mp3"
   },
   {
     "song_name": "半岛铁盒",
@@ -66,22 +12,10 @@
     "mp3_link": "http://hello.1zdigital.space/music/半岛铁盒 - 周杰伦.mp3"
   },
   {
-    "song_name": "半兽人",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%8D%8A%E5%85%BD%E4%BA%BA%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/半兽人 - 周杰伦.mp3"
-  },
-  {
     "song_name": "本草纲目",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%9C%AC%E8%8D%89%E7%BA%B2%E7%9B%AE%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/本草纲目 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "不该 (with aMEI)",
-    "singer": "周杰伦、张惠妹",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E4%B8%8D%E8%AF%A5%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/不该 (with aMEI) - 周杰伦、张惠妹.mp3"
   },
   {
     "song_name": "不能说的秘密",
@@ -90,34 +24,10 @@
     "mp3_link": "http://hello.1zdigital.space/music/不能说的秘密 - 周杰伦.mp3"
   },
   {
-    "song_name": "彩虹",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%BD%A9%E8%99%B9%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/彩虹 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "超人不会飞",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E8%B6%85%E4%BA%BA%E4%B8%8D%E4%BC%9A%E9%A3%9E%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/超人不会飞 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "大笨钟",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%A4%A7%E7%AC%A8%E9%92%9F%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/大笨钟 - 周杰伦.mp3"
-  },
-  {
     "song_name": "稻香",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%A8%BB%E9%A6%99%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/稻香 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "等你下课 (with 杨瑞代)",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AF%BE%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/等你下课 (with 杨瑞代) - 周杰伦.mp3"
   },
   {
     "song_name": "东风破",
@@ -126,34 +36,10 @@
     "mp3_link": "http://hello.1zdigital.space/music/东风破 - 周杰伦.mp3"
   },
   {
-    "song_name": "断了的弦",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%96%AD%E4%BA%86%E7%9A%84%E5%BC%A6%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/断了的弦 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "发如雪",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%8F%91%E5%A6%82%E9%9B%AA%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/发如雪 - 周杰伦.mp3"
-  },
-  {
     "song_name": "反方向的钟",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%8F%8D%E6%96%B9%E5%90%91%E7%9A%84%E9%92%9F%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/反方向的钟 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "分裂",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%88%86%E8%A3%82%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/分裂 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "枫",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%9E%AB%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/枫 - 周杰伦.mp3"
   },
   {
     "song_name": "告白气球",
@@ -164,7 +50,7 @@
   {
     "song_name": "搁浅",
     "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%91%B8%E6%B5%85%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
+    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%90%81%E6%B5%85%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/搁浅 - 周杰伦.mp3"
   },
   {
@@ -174,40 +60,10 @@
     "mp3_link": "http://hello.1zdigital.space/music/给我一首歌的时间 - 周杰伦.mp3"
   },
   {
-    "song_name": "轨迹",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E8%BD%A8%E8%BF%B9%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/轨迹 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "黑色毛衣",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E9%BB%91%E8%89%B2%E6%AF%9B%E8%A1%A3%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/黑色毛衣 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "黑色幽默",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E9%BB%91%E8%89%B2%E5%B9%BD%E9%BB%98%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/黑色幽默 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "红尘客栈",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%BA%A2%E5%B0%98%E5%AE%A2%E6%A0%88%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/红尘客栈 - 周杰伦.mp3"
-  },
-  {
     "song_name": "花海",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E8%8A%B1%E6%B5%B7%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/花海 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "回到过去",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%9B%9E%E5%88%B0%E8%BF%87%E5%8E%BB%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/回到过去 - 周杰伦.mp3"
   },
   {
     "song_name": "霍元甲",
@@ -216,34 +72,10 @@
     "mp3_link": "http://hello.1zdigital.space/music/霍元甲 - 周杰伦.mp3"
   },
   {
-    "song_name": "简单爱",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/songDetail/97744",
-    "mp3_link": "http://hello.1zdigital.space/music/简单爱 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "借口",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%80%9F%E5%8F%A3%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/借口 - 周杰伦.mp3"
-  },
-  {
     "song_name": "菊花台",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E8%8F%8A%E8%8A%B1%E5%8F%B0%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/菊花台 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "开不了口",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%BC%80%E4%B8%8D%E4%BA%86%E5%8F%A3%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/开不了口 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "可爱女人",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%8F%AF%E7%88%B1%E5%A5%B3%E4%BA%BA%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/可爱女人 - 周杰伦.mp3"
   },
   {
     "song_name": "兰亭序",
@@ -252,70 +84,16 @@
     "mp3_link": "http://hello.1zdigital.space/music/兰亭序 - 周杰伦.mp3"
   },
   {
-    "song_name": "浪漫手机",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%B5%AA%E6%BC%AB%E6%89%8B%E6%9C%BA%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/浪漫手机 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "龙卷风",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E9%BE%99%E5%8D%B7%E9%A3%8E%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/龙卷风 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "米兰的小铁匠",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%B1%B3%E5%85%B0%E7%9A%84%E5%B0%8F%E9%93%81%E5%8C%A0%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/米兰的小铁匠 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "明明就",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%98%8E%E6%98%8E%E5%B0%B1%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/明明就 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "哪里都是你",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%93%AA%E9%87%8C%E9%83%BD%E6%98%AF%E4%BD%A0%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/哪里都是你 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "那天下雨了",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/那天下雨了 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "你听得到",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E4%BD%A0%E5%90%AC%E5%BE%97%E5%88%B0%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/你听得到 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "飘移",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E9%A3%98%E7%A7%BB%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/飘移 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "蒲公英的约定",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E8%92%B2%E5%85%AC%E8%8B%B1%E7%9A%84%E7%BA%A6%E5%AE%9A%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/蒲公英的约定 - 周杰伦.mp3"
+    "song_name": "千里之外",
+    "singer": "周杰伦、费玉清",
+    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%8D%83%E9%87%8C%E4%B9%8B%E5%A4%96%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
+    "mp3_link": "http://hello.1zdigital.space/music/千里之外 - 周杰伦、费玉清.mp3"
   },
   {
     "song_name": "七里香",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E4%B8%83%E9%87%8C%E9%A6%99%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/七里香 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "千里之外",
-    "singer": "周杰伦、费玉清",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%8D%83%E9%87%8C%E4%B9%8B%E5%A4%96%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/千里之外 - 周杰伦、费玉清.mp3"
   },
   {
     "song_name": "青花瓷",
@@ -330,124 +108,16 @@
     "mp3_link": "http://hello.1zdigital.space/music/晴天 - 周杰伦.mp3"
   },
   {
-    "song_name": "珊瑚海",
-    "singer": "周杰伦、Lara梁心颐",
-    "qq_music_link": "https://y.qq.com/n/ryqq/songDetail/718486",
-    "mp3_link": "http://hello.1zdigital.space/music/珊瑚海 - 周杰伦、Lara梁心颐.mp3"
-  },
-  {
-    "song_name": "圣诞星 (feat. 杨瑞代)",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%9C%A3%E8%AF%9E%E6%98%9F%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/圣诞星 (feat. 杨瑞代) - 周杰伦.mp3"
-  },
-  {
-    "song_name": "手写的从前",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%89%8B%E5%86%99%E7%9A%84%E4%BB%8E%E5%89%8D%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/手写的从前 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "说好不哭 (with 五月天阿信)",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/说好不哭 (with 五月天阿信) - 周杰伦.mp3"
-  },
-  {
-    "song_name": "说好的幸福呢",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E8%AF%B4%E5%A5%BD%E7%9A%84%E5%B9%B8%E7%A6%8F%E5%91%A2%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/说好的幸福呢 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "说了再见",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E8%AF%B4%E4%BA%86%E5%86%8D%E8%A7%81%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/说了再见 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "算什么男人",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%AE%97%E4%BB%80%E4%B9%88%E7%94%B7%E4%BA%BA%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/算什么男人 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "甜甜的",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%94%9C%E7%94%9C%E7%9A%84%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/甜甜的 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "听见下雨的声音",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%90%AC%E8%A7%81%E4%B8%8B%E9%9B%A8%E7%9A%84%E5%A3%B0%E9%9F%B3%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/听见下雨的声音 - 周杰伦.mp3"
-  },
-  {
     "song_name": "听妈妈的话",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%90%AC%E5%A6%88%E5%A6%88%E7%9A%84%E8%AF%9D%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/听妈妈的话 - 周杰伦.mp3"
   },
   {
-    "song_name": "退后",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E9%80%80%E5%90%8E%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/退后 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "外婆",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%A4%96%E5%A9%86%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/外婆 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "我不配",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/songDetail/410320",
-    "mp3_link": "http://hello.1zdigital.space/music/我不配 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "我落泪情绪零碎",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%88%91%E8%90%BD%E6%B3%AA%E6%83%85%E7%BB%AA%E9%9B%B6%E7%A2%8E%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/我落泪情绪零碎 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "我是如此相信",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%88%91%E6%98%AF%E5%A6%82%E6%AD%A4%E7%9B%B8%E4%BF%A1%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/我是如此相信 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "湘女多情",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%B9%98%E5%A5%B3%E5%A4%9A%E6%83%85%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/湘女多情 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "心雨",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%BF%83%E9%9B%A8%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/心雨 - 周杰伦.mp3"
-  },
-  {
     "song_name": "烟花易冷",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/烟花易冷 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "阳光宅男",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E9%98%B3%E5%85%89%E5%AE%85%E7%94%B7%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/阳光宅男 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "爷爷泡的茶",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E7%88%B7%E7%88%B7%E6%B3%A1%E7%9A%84%E8%8C%B6%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/爷爷泡的茶 - 周杰伦.mp3"
   },
   {
     "song_name": "夜的第七章",
@@ -462,12 +132,6 @@
     "mp3_link": "http://hello.1zdigital.space/music/夜曲 - 周杰伦.mp3"
   },
   {
-    "song_name": "一点点",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E4%B8%80%E7%82%B9%E7%82%B9%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/一点点 - 周杰伦.mp3"
-  },
-  {
     "song_name": "一路向北",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E4%B8%80%E8%B7%AF%E5%90%91%E5%8C%97%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
@@ -480,18 +144,6 @@
     "mp3_link": "http://hello.1zdigital.space/music/以父之名 - 周杰伦.mp3"
   },
   {
-    "song_name": "雨下一整晚",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E9%9B%A8%E4%B8%8B%E4%B8%80%E6%95%B4%E6%99%9A%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/雨下一整晚 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "园游会",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E5%9B%AD%E6%B8%B8%E4%BC%9A%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/园游会 - 周杰伦.mp3"
-  },
-  {
     "song_name": "止战之殇",
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%AD%A2%E6%88%98%E4%B9%8B%E6%AE%87%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
@@ -502,12 +154,6 @@
     "singer": "周杰伦",
     "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%9A%84%E4%BD%9C%E5%93%81%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
     "mp3_link": "http://hello.1zdigital.space/music/最伟大的作品 - 周杰伦.mp3"
-  },
-  {
-    "song_name": "最长的电影",
-    "singer": "周杰伦",
-    "qq_music_link": "https://y.qq.com/n/ryqq/search?w=%E6%9C%80%E9%95%BF%E7%9A%84%E7%94%B5%E5%BD%B1%20%E5%91%A8%E6%9D%B0%E4%BC%A6",
-    "mp3_link": "http://hello.1zdigital.space/music/最长的电影 - 周杰伦.mp3"
   },
   {
     "song_name": "兰州一中校歌",
